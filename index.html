@@ -230,7 +230,7 @@
 <body>
 
 <div class="draftbar" id="draftbar">
-  <b>نسخة أولى للمراجعة</b> — الصور والأسعار وأرقام التواصل تجريبية وليست نهائية
+  <b>نسخة أولى للمراجعة</b> — <span data-draft>الصور والأسعار وأرقام التواصل تجريبية وليست نهائية</span>
 </div>
 
 <header class="site">
@@ -439,7 +439,7 @@
       document.querySelectorAll('[data-about-title]').forEach(function (n) { n.textContent = d.about.title; });
       document.querySelectorAll('[data-about-text]').forEach(function (n) { n.textContent = d.about.text; });
       document.querySelectorAll('[data-contact-title]').forEach(function (n) { n.textContent = d.contactTitle; });
-      document.querySelectorAll('[data-contact-sub]').forEach(function (n) { n.textContent = d.contactNote; });
+      document.querySelectorAll('[data-contact-sub]').forEach(function (n) { n.textContent = d.contactSub || d.contactNote; });
       document.querySelectorAll('[data-contact-note]').forEach(function (n) { n.textContent = d.contactNote; });
       document.querySelectorAll('[data-footer]').forEach(function (n) { n.textContent = d.footer; });
       document.querySelectorAll('[data-draft]').forEach(function (n) { n.textContent = d.draftNotice; });
